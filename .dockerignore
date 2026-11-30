@@ -1,0 +1,24 @@
+# Ignore dependencies and build artifacts across all packages
+**/node_modules
+**/build
+**/dist
+**/coverage
+
+# Ignore environment & secret files
+.env
+.env.*
+!.env.example
+
+# Ignore VCS, IDE, and OS metadata
+.git
+.gitignore
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Ignore logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
